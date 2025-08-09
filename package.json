@@ -1,0 +1,29 @@
+{
+  "name": "3d-customizer-wordpress",
+  "version": "1.0.0",
+  "description": "A WordPress plugin for 3D model customization with real-time material editing",
+  "main": "3d-customizer.php",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "wordpress",
+    "plugin",
+    "3d",
+    "customizer",
+    "threejs",
+    "webgl"
+  ],
+  "author": "Your Name",
+  "license": "GPL-2.0-or-later",
+  "repository": {
+    "type": "git",
+    "url": "your-repository-url"
+  },
+  "bugs": {
+    "url": "your-issues-url"
+  },
+  "homepage": "your-homepage-url",
+  "devDependencies": {},
+  "dependencies": {}
+} 
